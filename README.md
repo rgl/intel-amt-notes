@@ -463,6 +463,11 @@ EOF
   The source code is at:
   * https://github.com/Ylianst/MeshCommander
   * https://github.com/Ylianst/MeshCentral
+* Desktop applications that work like MeshCommander:
+  * [snibbo71/MeshCommander](https://github.com/snibbo71/MeshCommander) is MeshCommander packaged for Apple Silicon.
+  * [QuMesh](https://github.com/benmcollins/QuMesh) runs on macOS, Windows, and Linux.
+  * [OpenLAMT](https://github.com/Srv-02/OpenLAMT) runs on macOS, Windows, and Linux.
+  * [KVMate](https://github.com/s7i-labs/kvmate) runs on macOS.
 * https://www.meshcommander.com/meshcommander/firmware
   This can replace the UI of AMT with MeshCommander.
 * https://www.meshcommander.com/meshcommander/meshcmd
